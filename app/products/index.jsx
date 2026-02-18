@@ -154,7 +154,7 @@ export default function ProductsScreen() {
           <View className="flex-1 mr-2">
             <Button
               title="Preview Bill"
-              onPress={() => router.push('/bill')}
+              onPress={() => router.push('/preview')}
               variant="primary"
               icon={<Ionicons name="eye-outline" size={20} color="#ffffff" />}
             />

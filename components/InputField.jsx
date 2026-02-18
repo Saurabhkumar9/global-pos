@@ -1,4 +1,5 @@
 import { View, Text, TextInput } from 'react-native';
+import { Ionicons } from '@expo/vector-icons';
 
 export default function InputField({ 
   label, 
